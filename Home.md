@@ -4,7 +4,7 @@
 *  Die Gruppenanmeldung findet ihr [hier](Organisation Gruppenanmeldung)
 
 ### Spiel
-*  Den Ablauf findet ihr [hier](Spielablauf)
+*  Den Ablauf findet ihr <a href="https://github.com/lobnews/Surstwalat/wiki/Spiel-Spielablauf">hier</a>
 *  Die Regeln findet ihr [hier](Spiel Spielregeln)
 
 ### Messages
