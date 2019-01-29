@@ -1,18 +1,18 @@
 # Home
 ### Organisation
-*  Die Verantwortungsbereiche findet ihr [hier](Organisation Verantwortungsbereiche)
-*  Die Gruppenanmeldung findet ihr [hier](Organisation Gruppenanmeldung)
+*  Die Verantwortungsbereiche findet ihr <a href="https://github.com/lobnews/Surstwalat/wiki/Organisation-Verantwortungsbereiche">hier</a>
+*  Die Gruppenanmeldung findet ihr <a href="https://github.com/lobnews/Surstwalat/wiki/Organisation-Gruppenanmeldung">hier</a>
 
 ### Spiel
 *  Den Ablauf findet ihr <a href="https://github.com/lobnews/Surstwalat/wiki/Spiel-Spielablauf">hier</a>
-*  Die Regeln findet ihr [hier](Spiel Spielregeln)
+*  Die Regeln findet ihr <a href="https://github.com/lobnews/Surstwalat/wiki/Spiel-Spielregeln">hier</a>
 
 ### Messages
-*  [Dispatcher](Messages/Dispatcher)
-*  [Global event management](Messages/Globaleventmanagement)
-*  [Item management](Messages/Itemmanagement)
-*  [Lobby management](Messages/Lobbymanagement)
-*  [User session](Messages/Usersession)
-*  [User management](Messages/Usermanagement)
-*  [Location management](Messages/Locationmanagement)
-*  [Ki](Messages/Ki)
+*  <a href="https://github.com/lobnews/Surstwalat/wiki/Messages-Dispatcher">Dispatcher</a>
+*  <a href="https://github.com/lobnews/Surstwalat/wiki/Messages-GlobalEventManagement">Global Event Management</a>
+*  <a href="https://github.com/lobnews/Surstwalat/wiki/Messages-Itemmanagement">Item Management</a>
+*  <a href="https://github.com/lobnews/Surstwalat/wiki/Messages-Lobbymanagement">Lobby Management</a>
+*  <a href="https://github.com/lobnews/Surstwalat/wiki/Messages-Usersession">User Session</a>
+*  <a href="https://github.com/lobnews/Surstwalat/wiki/Messages-UserManagement">User Management</a>
+*  <a href="https://github.com/lobnews/Surstwalat/wiki/Messages-LocationManagement">Location Management</a>
+*  <a href="https://github.com/lobnews/Surstwalat/wiki/Messages-HealthManagement">Health Management</a>
