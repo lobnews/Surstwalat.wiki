@@ -10,25 +10,6 @@ Zu Spielbeginn wird ein Startspieler ermittelt, dies geschieht per Zufall. Jeder
 
 ***Spielzug***
 
-```mermaid  
-graph TD;
-    Zugbeginn-->Schadensermittlung; 
-    Schadensermittlung-->Inventar; 
-    Schadensermittlung-->Wurf;
-    Inventar-->Würfelauswahl;
-    Würfelauswahl-->Wurf;
-    Inventar-->Trankauswahl;
-    Trankauswahl-->Figurenheilungsauswahl;
-    Figurenheilungsauswahl-->Wurf;
-    Wurf-->Figurenauswahl;
-    Figurenauswahl-->Bewegung;  
-    Bewegung-->Nichts;
-    Bewegung-->Schmeißen; 
-    Bewegung-->Item;
-    Nichts-->Zugende;
-    Schmeißen-->Zugende;
-    Item-->Zugende;
-```
 Wenn ein Spieler am Zug ist, wird zuerst ermittelt, ob einer seiner Figuren Schaden erleidet. Dies ist der Fall, wenn sich eine Figur innerhalt der giftigen Zone befindet.
 Der Spieler kann sich zunächst entscheiden, ob er für seinen Spielzug ein Item einsetzen möchte. Als Items hat er Medikamente oder spezielle Würfel zur Verfügung, es kann aber pro Runde nur ein Item eingesetzt werden. Nachdem der Spieler dann gegebenenfalls ein Item eingesetzt hat, findet der Wurf statt. Steht das Ergebnis fest wählt der Spieler eine Figur, mit der er ziehen möchte. Er kann keine Figur wählen, mit der er eine eigene Figur schlagen würde. Je nachdem wo die Spielfigur landet können verschiedene Ereignisse eintreten:
 1.  Der Spieler landet auf einem freien Feld, nichts geschieht.
