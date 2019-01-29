@@ -6,7 +6,6 @@
 ### Spiel
 *  Den Ablauf findet ihr [hier](spiel/spielablauf)
 *  Die Regeln findet ihr [hier](spiel/spielregeln)
-*  Das Wiki findet ihr [hier](spiel/spielwikihome)
 
 ### Messages
 *  [Dispatcher](Messages/Dispatcher)
