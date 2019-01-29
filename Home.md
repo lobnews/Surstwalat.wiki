@@ -1,11 +1,11 @@
 # Home
 ### Organisation
-*  Die Verantwortungsbereiche findet ihr [hier](Organisation/Verantwortungsbereiche)
-*  Die Gruppenanmeldung findet ihr [hier](Organisation/Gruppenanmeldung)
+*  Die Verantwortungsbereiche findet ihr [hier](Organisation Verantwortungsbereiche)
+*  Die Gruppenanmeldung findet ihr [hier](Organisation Gruppenanmeldung)
 
 ### Spiel
-*  Den Ablauf findet ihr [hier](spiel/spielablauf)
-*  Die Regeln findet ihr [hier](spiel/spielregeln)
+*  Den Ablauf findet ihr [hier](Spiel Spielablauf)
+*  Die Regeln findet ihr [hier](Spiel Spielregeln)
 
 ### Messages
 *  [Dispatcher](Messages/Dispatcher)
