@@ -1,0 +1,1 @@
+*  [GoogleDocs - Ablauftabelle](https://docs.google.com/spreadsheets/d/14yRFJ_i70WNXVLnPBzzMWbu6mtl0S_3F890Fd2AfUbs/edit#gid=0)
