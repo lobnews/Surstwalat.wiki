@@ -4,7 +4,7 @@
 *  Die Gruppenanmeldung findet ihr [hier](Organisation Gruppenanmeldung)
 
 ### Spiel
-*  Den Ablauf findet ihr [hier](Spiel Spielablauf)
+*  Den Ablauf findet ihr [hier](Spiel/Spielablauf)
 *  Die Regeln findet ihr [hier](Spiel Spielregeln)
 
 ### Messages
