@@ -1,2 +1,1 @@
-# Home
-Willkommen im Wiki zum Projekt "FortDay"
+Willkommen im Wiki zum Projekt "FortDay"!
