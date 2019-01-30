@@ -107,8 +107,8 @@
 |9 – KI Marcel|
 |-|
 |**Aufgaben**|
-||
+|Übernimmt die Verwaltung der Ki's. Bestimmt welche Aktionen die Kis ausführen.|
 |**Ausgehende Ereignisse**|
 |-|
 |**Eingehende Ereignisse**|
-|-|
+||
