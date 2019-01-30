@@ -79,13 +79,13 @@ Wird an das Healthmanagement gesendet um zu sagen, dass eine Figur Schaden erhal
 <td>Integer</td>
 <td>ID des aktuellen Spiels</td>
 </tr>
-<tr>
-<td>CHARACTER_ID</td>
-<td>Integer</td>
-<td>Nummer der Spielfigur (1-4)</td>
-</tr>
 <td>DAMAGE</td>
 <td>Integer</td>
 <td>Erhaltener Schaden</td>
+</tr>
+<tr>
+<td>Body</td>
+<td>List<Integer></td>
+<td>Liste der IDs von betroffenen Token</td>
 </tr>
 </table>
