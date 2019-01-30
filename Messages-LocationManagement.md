@@ -16,7 +16,7 @@ Keine Kollisionen mehr vorhanden.
 </table>
 
 
-**PlayerOnFieldMessage**
+**PLAYER_ON_FIELD**
 
 Spielfigur auf einem Feld'.
 
@@ -38,18 +38,18 @@ Spielfigur auf einem Feld'.
 <td>Player id</td>
 </tr>
 <tr>
-<td>CHARACTER_ID</td>
+<td>TOKEN_ID</td>
 <td>Integer</td>
 <td>ID der Spielfigur</td>
 </tr>
 <tr>
-<td>Field</td>
+<td>FIELD_ID</td>
 <td>Integer</td>
 <td>Die Nummer des Feldes</td>
 </tr>
 </table>
 
-**CollisionWithPlayerMessage**
+**COLLISION_WITH_PLAYER**
 
 Kollision mit einem Gegner.
 
@@ -70,12 +70,12 @@ Kollision mit einem Gegner.
 <td>Player id</td>
 </tr>
 <tr>
-<td>CHARACTER_ID</td>
+<td>TOKEN_ID</td>
 <td>Integer</td>
 <td>ID der Spielfigur</td>
 </tr>
 <tr>
-<td>ENEMYPLAYER_ID</td>
+<td>ENEMY_PLAYER_ID</td>
 <td>Integer</td>
 <td>ID des Gegners</td>
 </tr>
@@ -86,7 +86,7 @@ Kollision mit einem Gegner.
 </tr>
 </table>
 
-**CollisionWithItemMessage**
+**COLLISION_WITH_ITEM**
 
 Kollision mit einem Item.
 
@@ -107,7 +107,7 @@ Kollision mit einem Item.
 <td>Player id</td>
 </tr>
 <tr>
-<td>CHARACTER_ID</td>
+<td>TOKEN_ID</td>
 <td>Integer</td>
 <td>ID der Spielfigur</td>
 </tr>
@@ -118,7 +118,7 @@ Kollision mit einem Item.
 </tr>
 </table>
 
-**CharactersInToxicMessage**
+**TOKENS_IN_TOXIC**
 
 Liste der Figuren die im Gift stehen.
 
@@ -140,7 +140,7 @@ Liste der Figuren die im Gift stehen.
 </tr>
 </table>
 
-**CollisionWithOwnCharacterMessage**
+**COLLISION_WITH_OWN_CHARACTER**
 
 Kollision mit einer eigenen Figur.
 
@@ -161,13 +161,13 @@ Kollision mit einer eigenen Figur.
 <td>Player id</td>
 </tr>
 <tr>
-<td>CHARACTER_ID</td>
+<td>TOKEN_ID</td>
 <td>Integer</td>
 <td>ID der Spielfigur</td>
 </tr>
 </table>
 
-**ToxicChangedMessage**
+**TOXIC_CHANGE**
 
 Zone hat sich verändert.
 
@@ -182,10 +182,5 @@ Zone hat sich verändert.
 <td>GAME_ID</td>
 <td>Integer</td>
 <td>ID des Spiels</td>
-</tr>
-<tr>
-<td>Fields</td>
-<td>List<Integer></td>
-<td>Liste der Felder die Gift sind</td>
 </tr>
 </table>
