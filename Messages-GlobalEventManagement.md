@@ -14,7 +14,7 @@ Wird am Anfang der Runde an Dispatcher, Client und Locationmanagement gesendet u
 <td>ID des aktuellen Spiels</td>
 </tr>
 <tr>
-<td>ZONE_BEGIN</td>
+<td>CURRENT_ZONE_BEGIN</td>
 <td>Integer</td>
 <td>Start giftigen Zone</td>
 </tr>
@@ -22,6 +22,11 @@ Wird am Anfang der Runde an Dispatcher, Client und Locationmanagement gesendet u
 <td>CURRENT_ZONE_SIZE</td>
 <td>Integer</td>
 <td>Größe der aktuell giftigen Zone</td>
+</tr>
+<tr>
+<td>NEXT_ZONE_BEGIN</td>
+<td>Integer</td>
+<td>Start giftigen Zone</td>
 </tr>
 <tr>
 <td>NEXT_ZONE_SIZE</td>
@@ -66,7 +71,7 @@ Wird an das Itemmanagement gesendet um zu signalisieren, dass die Items zu Begin
 
 <h3>TRIGGER_DAMAGE</h3>
 
-Wird an das Healthmanagement gesendet um zu sagen, dass eine Figur Schaden erhalten soll.
+Wird an das Healthmanagement gesendet um zu signalisieren, dass eine Figur Schaden erhalten soll.
 
 <table>
 <tr>
