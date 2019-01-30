@@ -19,7 +19,7 @@ Setzt die Gesundheit des angegebenen Tokens auf den Wert.
 <td>ID des aktuellen Spiels</td>
 </tr>
 <tr>
-<td>CHARACTER_ID</td>
+<td>TOKEN_ID</td>
 <td>Integer</td>
 <td>ID des Tokens</td>
 </tr>
@@ -51,7 +51,7 @@ Wird gesendet, wenn ein Token stirbt. Sollte es der letzte Token gewesen sein, w
 <td>ID des aktuellen Spiels</td>
 </tr>
 <tr>
-<td>CHARACTER_ID</td>
+<td>TOKEN_ID</td>
 <td>Integer</td>
 <td>ID des Tokens</td>
 </tr>
@@ -98,6 +98,11 @@ Die Tokens wurden erstellt.
 <td>PLAYER_ID</td>
 <td>Integer</td>
 <td>ID des Spieler, für den die Tokens erstellt wurden</td>
+</tr>
+<tr>
+<td>PLAYER_NO</td>
+<td>Integer</td>
+<td>Zugewiesene Nummer des Spielers (1-4)</td>
 </tr>
 <tr>
 <td>BODY</td>
