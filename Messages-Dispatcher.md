@@ -11,7 +11,7 @@ Wird gesendet, sobald ein Spieler einem Benutzer zugewiesen wurde.
 <tr>
 <td>MESSAGE_TYPE</td>
 <td>Integer</td>
-<td>MessageType.AssignPlayer (ordinal)</td>
+<td>MessageType.ASSIGN_PLAYER (ordinal)</td>
 </tr>
 <tr>
 <td>PLAYER_ID</td>
