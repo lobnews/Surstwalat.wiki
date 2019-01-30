@@ -3,7 +3,7 @@
 Ausgehende Nachricht:<br>
 
 Ein Item dem Spielfeld hinzufügen, wenn nachrichtig gesendet wird.<br>
-****ITEM_SPAWN****
+****SPAWN_ITEM****
 <table>
 <tr>
 <th>Eigenschaft</th>
@@ -29,7 +29,7 @@ Ein Item dem Spielfeld hinzufügen, wenn nachrichtig gesendet wird.<br>
 <br><br>
 
 Player hebte Item auf
-****ITEM_ADD_TO_USER****
+****ADD_ITEM_TO_PLAYER****
 <table>
 <tr>
 <th>Eigenschaft</th>
@@ -47,9 +47,9 @@ Player hebte Item auf
 <td>Player ID</td>
 </tr>
 <tr>
-<td>ITEM_ID</td>
-<td>Integer</td>
-<td>Item ID</td>
+<td>Body</td>
+<td>Item</td>
+<td>Item, dass hinzugefügt wird</td>
 </tr>
 </table>
 <br><br>
@@ -77,7 +77,7 @@ wird nach Anfrage von SEND_PLAYER_INVENTAR mit PLAYER_NO rausgesendet
 <td>Player ID</td>
 </tr>
 <tr>
-<td>im body</td>
+<td>Body</td>
 <td>List<Item></td>
 <td>Item ID</td>
 </tr>
