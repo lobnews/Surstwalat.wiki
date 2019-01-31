@@ -1,6 +1,7 @@
 ### Organisation
 * <a href="https://github.com/lobnews/Surstwalat/wiki/Organisation-Verantwortungsbereiche">Verantwortungsbereiche</a>
 * <a href="https://github.com/lobnews/Surstwalat/wiki/Organisation-Gruppenanmeldung">Gruppenanmeldung</a>
+* <a href="https://github.com/lobnews/Surstwalat/wiki/Installationsanleitung">Installationsanleitung</a>
 
 ### Spiel
 *  <a href="https://github.com/lobnews/Surstwalat/wiki/Spiel-Spielablauf">Spielablauf</a>
